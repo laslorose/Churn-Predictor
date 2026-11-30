@@ -1,0 +1,10 @@
+# data (too big for GitHub - download from Kaggle)
+*.parquet
+
+# local Python environment
+.venv/
+
+# junk
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
