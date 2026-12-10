@@ -8,3 +8,6 @@
 .DS_Store
 .ipynb_checkpoints/
 __pycache__/
+
+# Kaggle submission files (outputs of the notebooks)
+submission*.csv
